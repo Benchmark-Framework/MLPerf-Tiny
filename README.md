@@ -8,7 +8,7 @@ MLPerf-Tiny
 [![Docker](https://img.shields.io/badge/Docker-20.10-blue?logo=docker&logoColor=white)](https://www.docker.com/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-This repository contains the hardware and software setup for evaluating the YOLO12s model on different edge devices.
+This repository contains the hardware and software setup for evaluating different edge devices MLPerf-Tiny.
 
 ---
 
